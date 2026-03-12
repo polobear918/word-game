@@ -7,3 +7,5 @@ export type Piece = {
 };
 
 export type GameStatus = "idle" | "playing" | "finished";
+
+export type Winner = PlayerId | null;

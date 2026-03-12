@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Letter Push Battle",
-  description: "A browser-based two-player letter-pushing prototype."
+  title: "字母推进对战",
+  description: "一个基于浏览器的双人字母推进对战原型。"
 };
 
 type RootLayoutProps = {
